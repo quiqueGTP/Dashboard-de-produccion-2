@@ -1,0 +1,5 @@
+{
+  "name": "AI Production Scheduler & Image Editor",
+  "description": "A comprehensive production planning tool that allows users to create, organize, and track film shoots. It features a live dashboard for real-time progress monitoring and integrates Gemini AI to provide powerful text-based image editing for visual references.",
+  "requestFramePermissions": []
+}
